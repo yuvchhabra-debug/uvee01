@@ -1,0 +1,116 @@
+<!-- <!-- <!DOCTYPE html>
+<html>
+<head>
+    
+</head>
+<body>
+<h2>Login Page</h2>
+<input type="text" id="user" placeholder="Username"><br><br>
+<input type="password" id="pass" placeholder="Password"><br><br>
+<button onclick="login()">Login</button>
+<p id="msg"></p>]
+
+']]
+\[] -->
+<!-- <button id="btn">Click Me</button>
+<script>
+    const btn=document.getElementById("btn");
+    btn.addEventListener("click",function(){
+        console.log(this);
+    });
+    btn.addEventListener("click",()=>{
+        console.log(this);
+    })
+</script> -->
+<!-- <button onclick="process(showMessage)">Click</button>
+<script>
+    function process(callback) 
+    {
+         callback();
+    }
+
+    function showMessage()
+    {
+        alert("Callback Function Executed!");
+    }
+    </script> -->
+    
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="name" placeholder="Enter Name">
+<button onclick="display()">Submit</button>
+<p id="output"></p>
+
+<script>
+    const display=()=>{
+        let name=document.getElementById("name").value;
+        document.getElementById("output").innerText=
+        `Welcome,${name}`;
+    };
+</script>
+</body>
+
+</html>
+
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Student Registeration</h2>
+        <input type="text" id="name" placeholder="Student Name"><br><br>
+        <input type="number" id="m1" placeholder="Marks 1"><br><br>
+        <input type="number" id="m2" placeholder="Marks 2"><br><br>
+        <input type="number" id="m3" placeholder="Marks 3"><br><br>
+        <button onclick="calculate()">Calculate Result</button>
+        <p id="output"></p>
+    </div>
+    <script>
+        function calculate() {
+            let name=document.getElementById("name") .value;
+            let m1=Number(document.getElementById("m1").value);
+            let m2=Number(document.getElementById("m2").value); 
+            let m3=Number(document.getElementById("m3").value);          
+    
+        if(name===""|| m1===0|| m2===0|| m3===0){
+            document.getElementById("output").innerHTML=
+            "Please fill all details correctly!";
+            return;}
+          let total=getTotal(m1,m2,m3);
+          let percentage=getPercentage(total);
+          let grade=getGrade(percentage);
+          document.getElementById("output").innerHTML=
+          `Name:${name}<br>
+           Total:${total}<br>\
+           Percentage:${percentage}%<br>
+           Grade:${grade}`;
+        }
+        function getTotal(a,b,c){
+            return a+b+c;
+        }
+        function getPercentage(total){
+            return (total/300*100).toFixed(2);
+        } 
+        
+        function getGrade(per){
+            if(per>=80)return "A";
+            else if(per>=60)return "B";
+            else if(per>=40)return "C";
+            else return "Fail";
+        }
+           
+    </script>
+</body>
+</html> --> 

@@ -1,0 +1,83 @@
+<!-- <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Attempts</title>
+ </head>
+ <body>
+    <h2>3 Attempts Allowed</h2>
+    <input type="password"  id="pwd">
+    <button onclick="check()">Submit</button>
+    <p id ="msg"></p>
+    <script>
+        let attempts = 0;
+        function check(){
+            attempts++;
+        
+        if(document.getElementById("pwd").value==="admin"){
+            document.getElementById("msg").innerHTML = "Access Granted";
+        }
+        else if(attempts<3){
+            document.getElementById("msg").innerHTML = "Wrong Password.Attempts left:"+(3-attempts);
+        }else{
+            document.getElementById("msg").innerHTML = "Account Locked";
+        }
+    }
+    </script>
+    
+ </body>
+ </html> -->
+<!-- <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <h2>Call by Value Example in JavaScript</h2>
+    <p id="before"></p>
+    <p id="inside"></p>
+    <p id="after"></p>
+    <button onclick="updateMarks()">Update Marks</button>
+    <script>
+        function changeMarks(marks){
+            marks = 95;
+            document.getElementById("inside").innerHTML = "Marks inside function" +marks;
+        }
+        function updateMarks(){
+        let studentMarks =80;
+        document.getElementById("before").innerHTML = "Marks before function call:"+studentMarks;
+        changeMarks(studentMarks);
+        document.getElementById("after").innerHTML = "Marks after function call:"+studentMarks;}
+    </script>
+ </body>
+ </html> -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <h2>Guess the Number(1-10)</h2>
+    <input type="number" id="guess" placeholder="Enter number">
+    <button id="btn">Check</button>
+    <p id="result"></p>
+    <script>
+        const randomNumber=Math.floor(Math.random()*10)+1;
+        const checkGuess=()=>{
+            const userGuess=Number(document.getElementById("guess").value);
+            const result=document.getElementById("result");
+            if(userGuess===randomNumber){
+                result.innerHTML="🎉Coorect!You won!";
+            }else{
+                result.innerHTML="❌ Wrong!Try Again";
+            }
+        };
+        document.getElementById("btn").addEventListener("click",checkGuess);
+    </script>
+ </body>
+ </html>

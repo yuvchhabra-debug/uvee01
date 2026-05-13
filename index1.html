@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2> Arrow Function and Lexical this Example</h2>
+<script>
+  // Arrow Function Example
+  const sumNumbers = (x, y) => x + y;
+  console.log("Sum is: " + sumNumbers(4, 8));
+  // Lexical 'this' example
+  const user ={
+    name: "Yuvraj",
+    normalFunction: function(){
+      setTimeout(function(){
+        console.log("Normal this:",this.name);
+      },100)
+    },
+    arrowFunction:function(){
+      setTimeout(()=> {
+        console.log("Arrow this:",this.name);
+      },100);
+    }    
+  } ;
+  user.normalFunction(); 
+  user.arrowFunction();
+</script> 
+</body> 
+</html>

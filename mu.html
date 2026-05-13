@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Function Declaration vs Expression</h2>
+<script>
+ // Function Declaration (Hoisting works)
+ console.log(showMessage());
+ function showMessage() {
+ return "This function is hoisted!";}
+ // Function Expression (Hoisting does not work)
+ try {
+ console.log(displayMessage());
+ }
+ catch(error) {
+ console.log("Error occurred: " + error.message);
+ }
+ const displayMessage = function() {
+ return "This function is not hoisted!";
+ };
+ console.log(displayMessage());
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read Html Content</title>
+</head>
+<body>
+    <h2>JavaScript DOM-Read Content</h2>
+    <p id="demo">Hello G12ains</p>
+    <button onclick="readContent()">Read Content</button>
+    <script>
+        function readContent(){
+            let text=document.getElementById("demo").innerHTML;
+            console.log(text);
+            alert("Content is:" + text);
+}            
+</script>
+</body></html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change HTML Content</title>
+</head>
+<body>
+    <h2>JavaScript DOM-Change Content</h2>
+    <p id="demo">Hello</p>
+    <button onclick="changeContent()">Click Me</button>
+    <script>
+        function changeContent(){
+            document.getElementById("demo").innerHTML="Hello G12ains";
+        }
+    </script>
+    <button id="btn">Click</button>
+    <script>
+        document.getElementById("btn").addEventListener("click",function(){
+            alert("Button Clicked!");
+        });
+    </script>
+</body>
+</html>
